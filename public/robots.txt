@@ -1,0 +1,10 @@
+# https://yxepristinepropertyservices.ca
+User-agent: *
+Allow: /
+
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /auth/
+
+Sitemap: https://yxepristinepropertyservices.ca/sitemap.xml
