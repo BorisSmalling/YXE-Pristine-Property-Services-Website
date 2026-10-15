@@ -84,9 +84,8 @@ export const ContactFormSection = memo(function ContactFormSection({
                   <Clock className="h-5 w-5 text-white" strokeWidth={2} />
                 </div>
                 <div>
-                  <p className="text-base font-semibold text-gray-900">Hours</p>
-                  <p className="mt-1 text-base leading-relaxed text-gray-600">Open 24 hours a day, 7 days a week</p>
-                  <p className="text-base leading-relaxed text-gray-600">Saturday & Sunday: Closed</p>
+                  <p className="text-base font-semibold text-gray-900">Working hours</p>
+                  <p className="mt-1 text-base leading-relaxed text-gray-600">Mon - Friday: 8:30 to 5:30pm</p>
                 </div>
               </div>
             </div>

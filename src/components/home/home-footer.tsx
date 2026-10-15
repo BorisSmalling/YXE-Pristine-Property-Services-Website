@@ -27,6 +27,9 @@ export function HomeFooter() {
             <p className="mb-4 text-sm text-gray-400">
               Professional, eco-friendly cleaning for homes and businesses in Saskatoon and surrounding areas.
             </p>
+            <p className="mb-1 text-sm text-gray-400">
+              <span className="font-medium text-gray-300">Working hours:</span> Mon - Friday: 8:30 to 5:30pm
+            </p>
             <div className="flex gap-3">
               <a
                 href="#"

@@ -73,7 +73,7 @@ export function HeroSection({ typedLocation, typingCursorVisible }: HeroSectionP
           </p>
 
           <p className="mt-5 max-w-[42ch] text-[1.0625rem] leading-relaxed text-white/90 sm:max-w-[46ch] sm:text-lg md:max-w-[52ch] md:text-[1.125rem] md:leading-[1.6]">
-            Book eco-friendly carpet, ducts, upholstery, tile &amp; more across Saskatoon, Martensville, and Warman.
+            Book eco-friendly carpet, ducts, upholstery, tile &amp; more in Saskatoon and surrounding towns.
             Clear pricing. Professional crew.
           </p>
 

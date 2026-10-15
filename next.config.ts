@@ -4,6 +4,10 @@ const ONE_YEAR = 31536000;
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Parent folder has an empty package-lock.json that confuses Turbopack root inference.
+  turbopack: {
+    root: process.cwd(),
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
